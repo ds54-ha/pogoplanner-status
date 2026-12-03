@@ -19,20 +19,22 @@
   },
   {
     "name": "Alarmtest (wird gleich entfernt)",
-    "url": "https://www.pogoplanner.ch/gibt-es-nicht-alarmtest",
+    "url": "https://www.pogoplanner.ch/health",
     "icon": "https://icons.duckduckgo.com/ip3/www.pogoplanner.ch.ico",
     "slug": "alarmtest-wird-gleich-entfernt",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1900,
-    "timeDay": 1900,
-    "timeWeek": 1900,
-    "timeMonth": 1900,
-    "timeYear": 1900,
-    "dailyMinutesDown": {}
+    "status": "down",
+    "uptime": "96.57%",
+    "uptimeDay": "96.57%",
+    "uptimeWeek": "96.57%",
+    "uptimeMonth": "96.57%",
+    "uptimeYear": "96.57%",
+    "time": 1278,
+    "timeDay": 1278,
+    "timeWeek": 1278,
+    "timeMonth": 1278,
+    "timeYear": 1278,
+    "dailyMinutesDown": {
+      "2026-12-03": 0
+    }
   }
 ]

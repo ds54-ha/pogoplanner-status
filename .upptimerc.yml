@@ -10,9 +10,9 @@ sites:
       - 200
     maxResponseTime: 15000
   - name: Alarmtest (wird gleich entfernt)
-    url: https://www.pogoplanner.ch/gibt-es-nicht-alarmtest
+    url: https://www.pogoplanner.ch/health
     expectedStatusCodes:
-      - 200
+      - 418
 
 # Bei einem Ausfall öffnet Upptime ein Issue und weist es zu; GitHub schickt dann eine Mail.
 assignees:

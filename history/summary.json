@@ -4,17 +4,17 @@
     "url": "https://www.pogoplanner.ch/health",
     "icon": "https://icons.duckduckgo.com/ip3/www.pogoplanner.ch.ico",
     "slug": "pogo-planner",
-    "status": "up",
+    "status": "degraded",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 963,
-    "timeDay": 1072,
-    "timeWeek": 912,
-    "timeMonth": 963,
-    "timeYear": 963,
+    "time": 1732,
+    "timeDay": 10248,
+    "timeWeek": 3226,
+    "timeMonth": 1732,
+    "timeYear": 1732,
     "dailyMinutesDown": {}
   }
 ]
